@@ -93,6 +93,8 @@ Command to run the playbook:
 
 ## Optionally install Lua tooling
 
+[busted]: https://luarocks.org/modules/lunarmodules/busted
+
 Commands to install [busted]:
 
     sudo dnf install --assumeyes lua-devel gcc luarocks \
